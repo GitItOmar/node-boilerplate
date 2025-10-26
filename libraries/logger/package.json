@@ -1,0 +1,21 @@
+{
+  "name": "@lol-mcp/logger",
+  "version": "1.0.0",
+  "description": "Simple logger wrapper for lol-mcp project",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "keywords": [
+    "logger",
+    "logging",
+    "pino"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pino": "^9.5.0",
+    "pino-pretty": "^13.0.0"
+  }
+}

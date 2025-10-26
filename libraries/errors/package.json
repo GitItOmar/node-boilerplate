@@ -1,0 +1,14 @@
+{
+  "name": "@lol-mcp/errors",
+  "version": "1.0.0",
+  "description": "Base error classes for application error handling",
+  "main": "src/index.js",
+  "type": "module",
+  "keywords": [
+    "error",
+    "error-handling",
+    "app-error"
+  ],
+  "author": "",
+  "license": "ISC"
+}
